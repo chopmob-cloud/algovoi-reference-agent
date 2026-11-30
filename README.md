@@ -127,3 +127,11 @@ https://docs.algovoi.co.uk/canonicalisation-substrate
 ```
 
 The full invitation is at https://docs.algovoi.co.uk/canonicalisation-substrate#adopt-the-substrate
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-settlement-attestation`](https://github.com/chopmob-cloud/algovoi-settlement-attestation): the settlement attestation format
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
+- [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): the cross-language JCS conformance vector sets
+<!-- related:end -->
