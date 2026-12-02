@@ -131,9 +131,10 @@ The full invitation is at https://docs.algovoi.co.uk/canonicalisation-substrate#
 ## Related
 
 <!-- related:begin -->
+
 Part of the AlgoVoi **agents** category — [browse the agents category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Aagents).
 
-- [`algovoi-settlement-attestation`](https://github.com/chopmob-cloud/algovoi-settlement-attestation): the settlement attestation format
+- `algovoi-settlement-attestation`: the settlement attestation format
 - [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
 - [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): the cross-language JCS conformance vector sets
 - [`AlgoVoi-A2A-Card`](https://github.com/chopmob-cloud/AlgoVoi-A2A-Card): card_ref: a deterministic, content-addressed reference to an A2A AgentCard
