@@ -133,7 +133,7 @@ The full invitation is at https://docs.algovoi.co.uk/canonicalisation-substrate#
 <!-- related:begin -->
 Part of the AlgoVoi **agents** category — [browse the agents category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Aagents).
 
-- [`algovoi-settlement-attestation`](https://github.com/chopmob-cloud/algovoi-settlement-attestation): the settlement attestation format
+- `algovoi-settlement-attestation`: the settlement attestation format
 - [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
 - [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): the cross-language JCS conformance vector sets
 - [`AlgoVoi-A2A-Artifact`](https://github.com/chopmob-cloud/AlgoVoi-A2A-Artifact): artifact_ref: a deterministic, content-addressed reference to an A2A Task output
@@ -141,4 +141,6 @@ Part of the AlgoVoi **agents** category — [browse the agents category](https:/
 - [`algovoi-a2a-glink`](https://github.com/chopmob-cloud/algovoi-a2a-glink): AlgoVoi gibberlink + A2A reference
 - [`AlgoVoi-A2A-Task`](https://github.com/chopmob-cloud/AlgoVoi-A2A-Task): task_ref: a deterministic, content-addressed reference to an A2A Task delegation
 - [`algovoi-compliance-gate-a2a`](https://github.com/chopmob-cloud/algovoi-compliance-gate-a2a): Open, A2A-interoperable AlgoVoi Compliance Gate
+
+_Private repos, not publicly linkable: `algovoi-settlement-attestation`._
 <!-- related:end -->
